@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+
+  body {
+    background-color: #e3f4d6;
+    font-family: "Pangolin", cursive;
+    text-align: center;
+    padding: 0 20px;
+    color: #2e6b2e;
+  }
+  
+
+  header {
+    background-color: #7faa72;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 40px;
+  }
+  
+  nav a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #1e4d1e;
+    font-family: "Funnel Display", sans-serif;
+    font-weight: 600;
+    transition: color 0.3s ease;
+  }
+  
+  nav a:hover {
+    color: #3a993a;
+  }
+  
+
+  #brocolis {
+    width: 160px;
+    height: auto;
+    position: relative;
+    top: 2px;
+  }
+  
+
+  h1 {
+    font-family: "Knewave", cursive;
+    color: #145214;
+    font-size: 90px;
+    margin: 40px 0 30px;
+    text-shadow: 2px 2px 0 #b3db94;
+  }
+  
+
+  #detalhes-filme {
+    background-color: #f2ffe9;
+    border-radius: 15px;
+    padding: 30px 20px;
+    max-width: 700px;
+    margin: 0 auto;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  #detalhes-filme div {
+    min-height: 24px;
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-family: "Pangolin", cursive;
+    color: #215121;
+    transition: opacity 0.3s ease;
+  }
+  
+
+  
+  #nota {
+    font-size: 80px;
+    font-weight: bold;
+
+    color: #1b4e1b;
+  }
+  
+
+  input {
+    height: 50px;
+    width: 320px;
+    border: 2px solid #6fb76f;
+    border-radius: 30px;
+    text-align: center;
+    font-size: 18px;
+    font-family: "Funnel Display", sans-serif;
+    margin-top: 15px;
+    outline: none;
+    transition: border-color 0.3s ease;
+  }
+  
+  input:focus {
+    border-color: #3a993a;
+  }
+  
+
+  #erro {
+    color: darkred;
+    font-size: 16px;
+    margin-top: 10px;
+  }
+  
+
+  button {
+    height: 50px;
+    width: 140px;
+    border: none;
+    border-radius: 30px;
+    font-size: 20px;
+    color: white;
+    background-color: #41971f;
+    font-family: "Funnel Display", sans-serif;
+    margin-top: 20px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  button:hover {
+    cursor: pointer;
+    color: #1e4d1e;
+    background-color: #7adb66;
+  }
+  
+
+  

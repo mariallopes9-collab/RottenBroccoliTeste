@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rotten Broccoli</title>
+
+  <!-- fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Knewave&family=Pangolin&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<link rel="icon" href="img/download.png" type="image/x-icon">
+<body>
+  <header>
+    <nav>
+      <a href="#"><img src="img/brocolis.png" id="brocolis"></a>
+      <a href="#">Sobre</a>
+      <a href="#">Catálogo</a>
+      <a href="#">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Rotten Broccoli</h1>
+
+    <section id="detalhes-filme">
+      <div id="imagem"></div>
+      <div id="nome"></div>
+      <div id="genero"></div>
+      <div id="classificacao"></div>
+      <div id="idioma"></div>
+      <div id="nota"></div>
+
+      <!-- adicionar tecto de fundo do INPUT -->
+      <input type="number" id="valordigitado" placeholder="Digite o ID do Usuário">
+      <br><br>
+      <div id="erro"></div>
+    </section>
+
+    <br>
+    <section id="acoes">
+      <button onclick="valor()">Buscar</button>
+    </section>
+  </main>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
